@@ -1,0 +1,6 @@
+dist/
+*.exe
+*.zip
+terraform-provider-timedgate*
+.terraform/
+.terraform.lock.hcl
